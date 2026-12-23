@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selectors</title>
+    <style>
+        /* Element selector */
+        h1{
+            /* color: red; */
+        }
+        /* Class selector */
+        .box{
+            /* background-color: green; */
+        }
+        /* Id selector */
+        #mydiv_id{
+            /* background-color: red; */
+        }
+        /* Child selector */
+        div > p{
+            /* background-color: brown; */
+        }
+        /* Decendant selector */
+        div p{
+            /* color: cyan; */
+        }
+        /* Universal selector */
+        *{
+            /* color: red; */
+        }
+        /* Pseudo selector */
+        a:visited{
+            color: red;
+        }
+        button:hover{
+            background-color: black;
+            color: white;
+            font-size: 51px;
+        }
+    </style>
+</head>
+<body>
+    <h1>this is my heading.</h1>
+
+    <div>
+        <p>this is my paragraph inside div</p>
+            <h1>
+                <p>this is seccond.</p>
+            </h1>
+    </div>
+
+<a href="https://facobook.com">Google</a>
+<br><br>
+
+<button>save</button>
+
+</body>
+</html>
