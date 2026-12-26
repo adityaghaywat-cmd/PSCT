@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spacificity</title>
+    <style>
+        .myh1{
+            color: cyan;
+        }
+        
+        .myh3{
+            color: red;
+        }
+        .myh2{
+            color: brown;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="myh1 myh2 myh3" id="myid">Hello world</h1>
+</body>
+</html>
